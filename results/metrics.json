@@ -1,0 +1,16 @@
+{
+  "step_rise_time_s": 0.084,
+  "step_overshoot_pct": 0.887,
+  "step_settling_time_s": 0.102,
+  "steady_state_error_rpm": 0.0002,
+  "peak_current_a": 7.54,
+  "peak_iq_a": 7.54,
+  "disturbance_max_dip_rpm": 28.58,
+  "disturbance_recovery_time_s": 0.031,
+  "loaded_steady_error_rpm": 0.0009,
+  "loaded_iq_a": 3.25,
+  "step2_overshoot_pct": 0.373,
+  "step2_settling_time_s": 0.08,
+  "final_speed_rpm": 2200.01,
+  "max_id_a": 0.03
+}
